@@ -26,6 +26,9 @@ public class Assignment_1 {
 		int countCheckbox = driver.findElements(By.cssSelector("[type=Checkbox]")).size();
 		System.out.println("Total number of checkbox in page are : "+ countCheckbox);
 		System.out.println("count of checkbox : "+ countCheckbox);
+		System.out.println("count of checkbox : "+ countCheckbox);
+		System.out.println("count of checkbox : "+ countCheckbox);
+		System.out.println("count of checkbox : "+ countCheckbox);
 		
 		driver.close();
 		
